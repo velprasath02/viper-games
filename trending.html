@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Categories</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <div class="top-name">
+        <div class="top-round">
+            <img src="./image/viper.png" alt="">
+        </div>
+        <h1 class="brand">VIPER GAMES</h1>
+    </div>
+     <div class="ham">
+        <i class="fa-solid fa-bars"></i>
+    </div>
+    <div class="content">
+        <div class="top-nav">
+            <a href="./home.html">Home ></a>
+            <a href="">Trending</a>
+        </div>
+        <h4 class="section-title">Trending Multiplayer games</h4>
+        <div class="survival">
+        </div>
+        <h4 class="section-title">Trending AAA games</h4>
+        <div class="aaa">
+        </div>
+        <h4 class="section-title">Trending Action games</h4>
+        <div class="action">
+        </div>
+
+    </div>
+    <div class="footer">
+        <hr style="margin-top: 50px;">
+        <h2>VIPER GAMES</h2>
+        <p>VIPER GAMES is your ultimate destination for action, adventure, and endless gaming excitement. From the
+            latest releases to timeless classics, we bring you the best titles at unbeatable value. Stay connected, keep
+            playing, and let the games never stop!</p>
+        <h4 style="color: #C7D5E0;">© 2026 VIPER GAMES. All rights reserved.</h4>
+    </div>
+     <div class="sidebar">
+        <div class="top" style="display: flex;">
+            <div style="width: 50px; height: 50px;border-radius: 100%; margin-top: 10px; margin-left: 10px;"><img
+                    src="./image/viper.png" alt=""
+                    style="object-fit: cover; border-radius: 100%; width: 50px; height: 50px;"></div>
+            <h2 style="padding-left: 10px; color: #ffffff;">VIPER GAMES</h2>
+        </div>
+        <hr width="230px">
+        <div class="sidebar-options">
+            <a href="./home.html"><i class="fa-solid fa-store"></i> Your Store</a>
+            <a href="./categories.html"><i class="fa-solid fa-layer-group"></i> Categories</a>
+            <a href="./trending.html"><i class="fa-solid fa-fire"></i> Trending</a>
+            <a href="./recommend.html"><i class="fa-solid fa-ranking-star"></i> Recommended</a><a href="./news.html"><i
+                    class="fa-solid fa-newspaper"></i> News</a>
+            <button class="lbtn">Login</button>
+        </div>
+    </div>
+</body>
+
+</html>
+
+<style>
+    .top-name {
+        width: 100%;
+        height: 70px;
+        text-align: center;
+        display: flex;
+        justify-content: center;
+        background-color: #171A21;
+        color: #ffffff;
+        cursor: pointer;
+    }
+
+    .top-name h1 {
+        padding-left: 10px;
+    }
+
+    .top-round {
+        height: 50px;
+        width: 50px;
+        border-radius: 100%;
+        padding-top: 15px;
+    }
+
+    .top-round img {
+        height: 50px;
+        width: 50px;
+        border-radius: 100%;
+    }
+
+    .ham {
+        position: fixed;
+        top: 22px;
+        left: 20px;
+        color: #ffffff;
+        font-size: 25px;
+        z-index: 21;
+    }
+        .sidebar {
+        position: fixed;
+        top: 0px;
+        left: 0;
+        width: 250px;
+        height: 100vh;
+        background-color: #1b283b;
+        box-shadow: 0 0 20px black;
+        z-index: 22;
+        display: none;
+
+
+    }
+
+    .sidebar.active {
+        display: block;
+    }
+
+    .sidebar a:hover {
+        color: #ffffff;
+    }
+
+    .sidebar-options {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        margin-top: 10px;
+    }
+
+    .sidebar-options a {
+        color: #C7D5E0;
+        text-decoration: none;
+        padding-left: 20px;
+    }
+
+    .lbtn {
+        height: 35px;
+        width: 130px;
+        margin-left: 50px;
+        border-radius: 40px;
+        border: none;
+        margin-left: 50px;
+        margin-top: 10px;
+        background-color: #475168;
+        color: #ffffff;
+    }
+
+    .lbtn:hover {
+        background-color: #171A21;
+    }
+    .footer {
+        text-align: center;
+        background-color: #171A21;
+        height: 210px;
+    }
+
+    .footer {
+        color: #ffffff;
+    }
+
+    body {
+        margin: 0;
+        padding: 0;
+        background-color: #1b283b;
+        width: auto;
+        height: auto;
+        font-family: "Inter", sans-serif;
+        font-optical-sizing: auto;
+        font-style: normal;
+    }
+
+    .top-nav {
+        display: flex;
+        flex-direction: row;
+        gap: 10px;
+        padding: 10px;
+    }
+
+    .top-nav a {
+        color: #ffffff;
+        text-decoration: none;
+    }
+
+    .aaa-game {
+        flex: 1 1 200px;
+        max-width: 350px;
+        display: flex;
+        flex-direction: column;
+        box-shadow: 0 0 5px black;
+
+    }
+
+    .aaa-game:hover {
+        transition: transform 0.6s ease;
+        transform: translateY(-8px);
+    }
+
+    .aaa-image {
+        width: 100%;
+        aspect-ratio: 16/9;
+        object-fit: cover;
+
+    }
+
+    .aaa-detail {
+        padding: 10px;
+        color: #ffffff;
+    }
+
+    .aaa-detail h4 {
+        margin: 4px 0;
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+
+    }
+
+    .aaa-detail h5 {
+        margin: 4px 0;
+    }
+
+    .section-title {
+        margin: 20px 0 10px 15px;
+        color: #C7D5E0;
+    }
+
+    .aaa,
+    .action,
+    .survival {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        margin-left: 30px;
+        align-items: stretch;
+        margin-bottom: 40px;
+    }
+
+
+
+
+    @media (max-width: 768px) {
+
+        .aaa,
+        .action,
+        .survival {
+            margin-left: 0;
+            padding: 0 15px;
+            justify-content: center;
+        }
+
+        .aaa-game {
+            max-width: 100%;
+
+        }
+
+        .aaa-detail h5 {
+            opacity: 0.9;
+            font-weight: 500;
+        }
+
+        .aaa-detail {
+            height: auto;
+        }
+    }
+    .game-link {
+        text-decoration: none;
+        color: inherit;
+        display: block;
+    }
+      .ham {
+            top: 18px;
+            font-size: 22px;
+        }
+
+        .sidebar {
+            width: 240px;
+        }
+</style>
+
+<script>
+      let aaa = [{
+        title: "Red Dead Redemption II",
+        price: "₹4499",
+        image: "./image/rdr2.jpg",
+        link: "https://store.steampowered.com/app/1174180/Red_Dead_Redemption_2/"
+    },
+    {
+
+        title: "SpiderMan Remastered",
+        price: "₹3999",
+        image: "./image/sm.png",
+        link: "https://store.steampowered.com/app/1817070/Marvels_SpiderMan_Remastered/"
+    },
+    {
+
+        title: "Black Myth: Wukong",
+        price: "₹3599",
+        image: "./image/bmw.webp",
+        link: "https://store.steampowered.com/app/2358720/Black_Myth_Wukong/"
+    },
+    {
+        title: "Cyberpunk 2077",
+        price: "₹2999",
+        image: "./image/cb.png",
+        link: "https://store.steampowered.com/app/1091500/Cyberpunk_2077/"
+    }
+
+    ]
+  let action = [{
+        title: "Call of duty: Modern Warfare II",
+        price: "₹4999",
+        image: "./image/II.jpg",
+        link: "https://store.steampowered.com/app/1938090/Call_of_Duty_Modern_Warfare_II/"
+    },
+    {
+        title: "Ready or not",
+        price: "₹1995",
+        image: "./image/ron.jpg",
+        link: "https://store.steampowered.com/app/1144200/Ready_or_Not/"
+    },
+    {
+        title: "Grand Theft Auto V",
+        price: "₹2499",
+        image: "./image/gta5.jpg",
+        link: "https://store.steampowered.com/app/3240220/Grand_Theft_Auto_V_Enhanced/"
+    },
+    {
+        title: "God of War",
+        price: "₹3299",
+        image: "./image/gow.jpg",
+        link: "https://store.steampowered.com/app/1593500/God_of_War/"
+    },]
+    let survival = [{
+        title: "ARC Raiders",
+        price: "₹2467",
+        image: "./image/arc.webp",
+        link:"https://store.steampowered.com/app/1808500/ARC_Raiders/"
+    },
+    {
+        title: "Fortnite",
+        price: "Free",
+        image: "./image/fort.jpg",
+        link:"https://www.fortnite.com/"
+    },
+    {
+        title: "Black OPS 7",
+        price: "₹4999",
+        image: "./image/bo7.jpg",
+        link:"https://store.steampowered.com/app/3606480/Call_of_Duty_Black_Ops_7/"
+    },
+    {
+        title: "Clair Obscur: Expedition 33",
+        price: "₹3499",
+        image: "./image/ex.jpg",
+        link:"https://store.steampowered.com/app/1903340/Clair_Obscur_Expedition_33/"
+    },]
+    function RenderAAA() {
+        var rowone = document.querySelector(".aaa")
+        var rowtwo = document.querySelector(".action")
+        var rowthree = document.querySelector(".survival")
+        aaa.forEach(card => {
+            rowone.innerHTML += `
+            <a href="${card.link}"target="_blank"class="game-link">
+                <div class="aaa-game">
+                    <img src=${card.image} class="aaa-image">
+                    <div class="aaa-detail">
+                        <h4>${card.title}</h4>
+                        <h5>${card.price}</h5>
+                    </div>
+                </div>
+            </a>`
+    
+        })
+        action.forEach(card => {
+            rowtwo.innerHTML += `
+             <a href="${card.link}"target="_blank"class="game-link">
+                <div class="aaa-game">   
+                    <img src=${card.image} class="aaa-image">
+                    <div class="aaa-detail">
+                        <h4>${card.title}</h4>
+                        <h5>${card.price}</h5>
+                    </div>
+                </div>
+            </a>
+            `
+        })
+        survival.forEach(card => {
+            rowthree.innerHTML += `
+             <a href="${card.link}"target="_blank"class="game-link">
+                <div class="aaa-game">   
+                    <img src=${card.image} class="aaa-image">
+                    <div class="aaa-detail">
+                        <h4>${card.title}</h4>
+                        <h5>${card.price}</h5>
+                    </div>
+                </div>
+            </a>
+            `
+        })
+    }
+    RenderAAA()
+     var brand = document.querySelector(".brand").addEventListener("click", function () {
+        window.location.href = "./home.html"
+    })
+          var hamoption = document.querySelector(".ham")
+    var side = document.querySelector(".sidebar")
+    hamoption.addEventListener("click", (e) => {
+        e.stopPropagation();
+        side.style.display = "block"
+    })
+    var top = document.querySelector(".top")
+    top.addEventListener("click", (e) => {
+        e.stopPropagation();
+        side.style.display = "none"
+    })
+    var btn = document.querySelector(".lbtn").addEventListener("click", function () {
+        window.location.href = "./login.html"
+    })
+
+</script>
