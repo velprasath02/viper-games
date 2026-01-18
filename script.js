@@ -143,5 +143,5 @@ var btn = document.querySelector(".lbtn").addEventListener("click", function () 
     window.location.href = "./login.html"
 })
  var brand = document.querySelector(".brand").addEventListener("click", function () {
-        window.location.href = "./home.html"
+        window.location.href = "./index.html"
     })
